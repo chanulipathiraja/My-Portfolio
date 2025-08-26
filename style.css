@@ -281,10 +281,12 @@ span{
 
 .portfolio-layer h4 {
     font-size: 3rem;
+    color: black;
 }
 .portfolio-layer p {
     font-size: 1.8rem;
     margin: 3remo 1rem;
+    color: black;
 }
 .portfolio-layer a {
     display: inline;
